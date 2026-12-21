@@ -356,9 +356,7 @@ Eventify was prepared alongside the **Code0 (CodeZero AI IDE) VS Code extension*
 
 ---
 
-## Screenshots
 
-Run the application locally and capture screenshots of the following key views for your portfolio or submission:
 
 - *Landing Page* — Hero section, live platform stats, featured upcoming events
 - *Explore Events* — Search, category filters, date filter, and load-more grid
