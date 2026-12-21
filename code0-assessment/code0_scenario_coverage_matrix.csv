@@ -1,0 +1,13 @@
+Module,Total Test Cases,Positive,Negative,Edge / Compatibility,Security / Cost,P0,P1,P2,Mapped Test IDs
+Installation & Activation,3,2,1,0,0,1,0,2,"TC-01, TC-02, TC-03"
+Auth & Account,3,2,1,0,0,1,2,0,"TC-04, TC-05, TC-06"
+Provider & OpenRouter,5,0,1,2,2,1,4,0,"TC-07, TC-08, TC-09, TC-10, TC-11"
+Indexing & Repos,5,4,1,0,0,1,2,2,"TC-12, TC-13, TC-14, TC-15, TC-16"
+Chat & Context,4,3,0,1,0,2,1,1,"TC-17, TC-18, TC-19, TC-20"
+Agent Team & Memory,4,2,0,0,2,2,2,0,"TC-21, TC-22, TC-23, TC-24"
+Modes & Plan Gates,3,0,1,0,2,2,1,0,"TC-25, TC-26, TC-27"
+Code Graph & Tracing,2,2,0,0,0,1,1,0,"TC-28, TC-29"
+Git Tree & Blame,3,2,0,1,0,1,1,1,"TC-30, TC-31, TC-32"
+Usage & Privacy,1,1,0,0,0,0,0,1,"TC-33"
+Edge & Resilience,2,0,1,0,1,0,2,0,"TC-34, TC-35"
+TOTAL,35,18,6,4,7,12,16,7,TC-01 through TC-35
