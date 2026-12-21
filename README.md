@@ -358,8 +358,4 @@ Eventify was prepared alongside the **Code0 (CodeZero AI IDE) VS Code extension*
 
 
 
-- *Landing Page* — Hero section, live platform stats, featured upcoming events
-- *Explore Events* — Search, category filters, date filter, and load-more grid
-- *Event Details* — Large banner, organizer card, seat availability bar, RSVP / Cancel button
-- *User Dashboard* — KPI stats, upcoming RSVPs, event history, and profile settings
-- *Organizer Hub* — KPI stats, event management table, create/edit modal, and attendees roster
+
