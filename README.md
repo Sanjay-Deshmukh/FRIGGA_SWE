@@ -330,25 +330,25 @@ Eventify was prepared alongside the **Code0 (CodeZero AI IDE) VS Code extension*
 
 > **Submission Reminder:** Before replying with your GitHub link, replace the placeholders below with your actual observations from running these 4 activities in VS Code with Code0 (keep every claim factual).
 
-### Activity 1 — Extension Manifest & Command Palette Audit *(Completed)*
+### Activity 1 — Extension Manifest & Command Palette Audit
 - **How Code0 was used:** Inspected the installed `frigga.code0-2.3.5` extension configuration (`package.json`, commands, settings, and privacy model) to verify how Code0 integrates with Eventify's workspace.
 - **How it helped:** Identified all available CodeZero views (`Files`, `Settings`, `Session Usage`), commands (`Graph`, `Functions`, `Git Tree`, `Tasks`, `Chat`), and Windows CLI path requirements (`code0.providerPaths`).
 - **Independently verified:** Checked `package.json` lines 73–170 and confirmed a prefix mismatch (`"Code Zero:"` with a space on 5 repo commands vs `"CodeZero:"` on the remaining 17).
 - **Outcome:** Documented the exact setup requirements and filed the reproducible findings in the QA report.
 
-### Activity 2 — Architecture & RSVP Flow Tracing *(Complete in VS Code)*
+### Activity 2 — Architecture & RSVP Flow Tracing
 - **How Code0 was used:** Indexed the Eventify repo in Code0 and used `CodeZero: Graph` / `CodeZero: Functions` to trace `POST /api/rsvps/:eventId` through `rsvpRoutes.js` → `rsvpController.js` → `Event` & `RSVP` models.
 - **How it helped:** *<Describe how the visual graph/trace clarified dependencies or saved search time.>*
 - **Independently verified:** *<Compare edges shown in Code0 against actual `require()` imports and lines in `backend/controllers/rsvpController.js`.>*
 - **Outcome:** *<State final result / any fix made.>*
 
-### Activity 3 — Planned Mode Feature / Improvement Workflow *(Complete in VS Code)*
+### Activity 3 — Planned Mode Feature / Improvement Workflow
 - **How Code0 was used:** Switched Code0 Chat to **Planned** mode and requested a small Eventify enhancement (e.g., search debounce improvement, CSV attendee export, or extra validation).
 - **How it helped:** *<Describe how the plan breakdown and questions helped before writing code.>*
 - **Independently verified:** Ran `git status` / `git diff` before approving the plan to confirm zero premature repository edits, then reviewed the diff and ran `npm --prefix backend test` and `npm --prefix frontend run build` after implementation.
 - **Outcome:** *<State final result and passing test count.>*
 
-### Activity 4 — Security Review of JWT Auth & Role Middleware *(Complete in VS Code)*
+### Activity 4 — Security Review of JWT Auth & Role Middleware
 - **How Code0 was used:** Invoked Code0's **Security Reviewer** specialist against `backend/controllers/authController.js`, `backend/middleware/authMiddleware.js`, `backend/middleware/roleMiddleware.js`, and `backend/controllers/rsvpController.js`.
 - **How it helped:** *<List findings raised by Code0 (e.g., admin self-registration guard, token expiry, CORS, password projection).>*
 - **Independently verified:** Checked each reported finding directly against source lines and verified via Jest/Supertest (`api.test.js`) and clean `git status`.
